@@ -1,0 +1,7 @@
+{
+  "versionCode": 4,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/vinniciusroliveira/Organizae-Releases/releases/download/v1.0.4/organizae-v1.0.4.apk",
+  "notes": "Filtro de escopo no Resumo e gráfico, vencimento e status Pago/Pendente, recorrência mensal, categorias personalizadas, busca e duplicação rápida.",
+  "mandatory": false
+}
