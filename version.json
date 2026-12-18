@@ -1,7 +1,7 @@
-﻿{
-  "versionCode": 6,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/vinniciusroliveira/Organizae-Releases/releases/download/v1.0.6/organizae-v1.0.6.apk",
-  "notes": "Saldo realizado considera apenas itens pagos, com linha discreta de Previsto, pendências separadas (A receber / A pagar) e gráfico de despesas pagas.",
+{
+  "versionCode": 5,
+  "versionName": "1.0.5",
+  "apkUrl": "https://github.com/vinniciusroliveira/Organizae-Releases/releases/download/v1.0.5/organizae-v1.0.5.apk",
+  "notes": "Notificações locais personalizadas de vencimento (5, 3, 1 dia antes e no dia) com seletor de horário e cancelamento automático ao pagar.",
   "mandatory": false
 }
